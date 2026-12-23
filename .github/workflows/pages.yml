@@ -1,6 +1,6 @@
 name: Pages
 
-# Publishes site/ to https://nhutruong-struct.github.io/tonesnap/
+# Publishes site/ to https://nhutruong-struct.github.io/tone-snap/
 on:
   push:
     branches: [develop]

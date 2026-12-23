@@ -242,7 +242,7 @@ In Claude Code:
 ## Troubleshooting
 
 - **Hooks do not run:**
-  - Open Claude Code in the `tonesnap` folder, where `.claude/settings.json` lives (a session in one of its worktrees works too).
+  - Open Claude Code in the `tone-snap` folder, where `.claude/settings.json` lives (a session in one of its worktrees works too).
   - Hooks are read when a session starts; open a new session after changing `settings.json`.
   - Type `/hooks` in a `claude` terminal to list them.
   - Hooks run under Git Bash. Without Git Bash, Claude Code falls back to PowerShell, where `${CLAUDE_PROJECT_DIR}` may not expand.
